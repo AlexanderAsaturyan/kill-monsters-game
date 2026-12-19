@@ -32,7 +32,7 @@ public class GunController : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.Mouse0))
         {
             bullet = Instantiate(bulletPrefab, bulletSpawnPoint.position, bulletSpawnPoint.rotation);
-            bullet.velocity = bulletSpawnPoint.forward * bulletSpeed;
+            bullet.linearVelocity = bulletSpawnPoint.forward * bulletSpeed;
             audioController.PlayShootSound();
             if (isUpgraded)
             {
